@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: codeface
+    runtime: docker
+    plan: free
+    healthCheckPath: /frontend/index.php
+    envVars:
+      - key: CODEFACE_DB_DRIVER
+        value: sqlite

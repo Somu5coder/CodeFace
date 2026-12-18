@@ -1,0 +1,6 @@
+database/data/*.sqlite-wal
+database/data/*.sqlite-shm
+database/data/avatars/*
+usr/
+.git
+.DS_Store
